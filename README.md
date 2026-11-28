@@ -2,7 +2,7 @@
 
 Home Assistant blueprint to control camera lights using Frigate detections, zone filters, and the sun's elevation.
 
-[![Import Blueprint](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2Fcoruscant187%2Ffrigate-light-blueprint%2Fblob%2Fmain%2FFrigate_Camera_Light%2FStable.yaml)
+[![Import Blueprint](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2Fcoruscant187%2Ffrigate-light-blueprint%2Fblob%2Fmain%2FFrigate_Camera_Light%2Ffrigate_camera_light.yaml)
 
 ## Features
 
@@ -19,7 +19,7 @@ Home Assistant blueprint to control camera lights using Frigate detections, zone
 
 ## Setup
 
-1. Import [Stable.yaml](Frigate_Camera_Light/Stable.yaml) using the button above, or paste its GitHub URL into **Settings → Automations & scenes → Blueprints → Import blueprint**.
+1. Import [frigate_camera_light.yaml](Frigate_Camera_Light/frigate_camera_light.yaml) using the button above, or paste its GitHub URL into **Settings → Automations & scenes → Blueprints → Import blueprint**.
 2. Create an automation and select the Frigate camera and the light to control.
 3. Enter at least one exact Frigate zone ID. Use zone IDs unique to that camera.
 4. Select `sun.sun` or a numeric sun elevation sensor. Adjust the threshold and timings if needed.
